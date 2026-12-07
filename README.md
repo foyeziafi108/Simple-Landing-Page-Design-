@@ -21,7 +21,7 @@ Restro is a simple and stylish landing page for a restaurant website. It has a d
 restro-landing-page/
 │
 ├── index.html      # Main HTML file
-├── style.css       # All styling
+                    ├── style.css       # All styling
 ├── images/         # Food and background images
 └── README.md       # Project documentation
 ​```
